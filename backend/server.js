@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 
 import authRoutes from './routes/auth.routes.js';
 
-dotenv.config();
+dotenv.config({ path: './backend/.env' });
 
 const app = express();
 

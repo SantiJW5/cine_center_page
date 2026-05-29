@@ -50,7 +50,7 @@ function Header() {
             </button>
 
             <button className="logout-button" onClick={logout}>
-              Salir
+              Cerrar Sesion
             </button>
           </>
         )}
