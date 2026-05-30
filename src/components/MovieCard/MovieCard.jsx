@@ -1,8 +1,9 @@
+import { Link } from 'react-router-dom';
 import './MovieCard.css';
 
 function MovieCard({ movie }) {
   return (
-    <div className="movie-card">
+    <Link to={`/pelicula/${movie.slug}`} className="movie-card">
       {movie.estreno && <span className="tag">ESTRENO</span>}
 
       {movie.image ? (
@@ -12,7 +13,7 @@ function MovieCard({ movie }) {
           <span>{movie.title}</span>
         </div>
       )}
-    </div>
+    </Link>
   );
 }
 
