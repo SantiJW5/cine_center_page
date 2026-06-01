@@ -253,3 +253,48 @@
     gap: 10px 25px;
   }
 }
+
+.times-list button.active {
+  background: #df242a;
+  color: white;
+  box-shadow: 0 0 14px rgba(223, 36, 42, 0.55);
+}
+
+.formats-list button.active {
+  background: #df242a;
+  color: white;
+  box-shadow: 0 0 14px rgba(223, 36, 42, 0.55);
+}
+
+.buy-ticket-container {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: white;
+}
+
+.buy-ticket-container p {
+  font-size: 15px;
+  color: #dcdcdc;
+}
+
+.buy-ticket-button {
+  width: 230px;
+  height: 48px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ff182c;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 18px rgba(255, 24, 44, 0.45);
+}
+
+.buy-ticket-button:hover {
+  background: #ff3446;
+  transform: scale(1.03);
+}

@@ -7,6 +7,8 @@ import Register from './pages/Register/Register';
 import MovieDetail from './pages/MovieDetail/MovieDetail';
 import ProtectedRoute from './components/ProtectedRoute/ProtectedRoute';
 import WhatsappButton from './components/WhatsappButton/WhatsappButton';
+import SeatSelection from './pages/SeatSelection/SeatSelection';
+import Profile from './pages/Profile/Profile';
 
 import './App.css';
 
@@ -21,10 +23,27 @@ function App() {
         <Route path="/register" element={<Register />} />
 
         <Route
+          path="/perfil"
+          element={
+            <ProtectedRoute>
+              <Profile />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
           path="/pelicula/:slug"
           element={
             <ProtectedRoute>
               <MovieDetail />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/compra/:slug"
+          element={
+            <ProtectedRoute>
+              <SeatSelection />
             </ProtectedRoute>
           }
         />

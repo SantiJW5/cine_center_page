@@ -45,9 +45,9 @@ function Header() {
           </>
         ) : (
           <>
-            <button className="user-button">
+            <Link to="/perfil" className="user-button">
               {user.nombre}
-            </button>
+            </Link>
 
             <button className="logout-button" onClick={logout}>
               Cerrar Sesion
